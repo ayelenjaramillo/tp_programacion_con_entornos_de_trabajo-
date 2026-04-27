@@ -1,0 +1,89 @@
+[
+    {
+        "id": 1,
+        "typeOf": "Proyecto",
+        "nombreProyecto": "Clínica de Fútbol Infantil",
+        "description": "Programa de entrenamiento para niños de 6 a 12 años enfocado en habilidades técnicas y trabajo en equipo.",
+        "categoria": "Deporte",
+        "formato": "PDF",
+        "mostrable": true
+    },
+    {
+        "id": 2,
+        "typeOf": "Proyecto",
+        "nombreProyecto": "App de Gestión de Turnos Médicos",
+        "description": "Aplicación web para reservar, cancelar y gestionar turnos en centros de salud.",
+        "categoria": "Tecnología",
+        "formato": "PDF",
+        "mostrable": true
+    },
+    {
+        "id": 3,
+        "typeOf": "Proyecto",
+        "nombreProyecto": "Plan de Alimentación Saludable",
+        "description": "Guía nutricional personalizada con recetas y seguimiento semanal.",
+        "categoria": "Salud",
+        "formato": "PDF",
+        "mostrable": true
+    },
+    {
+        "id": 4,
+        "typeOf": "Proyecto",
+        "nombreProyecto": "Tienda Online de Indumentaria",
+        "description": "Desarrollo de e-commerce para venta de ropa con pasarela de pagos integrada.",
+        "categoria": "Negocio",
+        "formato": "PDF",
+        "mostrable": true
+    },
+    {
+        "id": 5,
+        "typeOf": "Proyecto",
+        "nombreProyecto": "Cobertura Fotográfica Liga Local",
+        "description": "Servicio de fotografía deportiva para partidos de la liga amateur.",
+        "disponible": true,
+        "categoria": "Deporte",
+        "formato": "JPG",
+        "mostrable": true
+    },
+    {
+        "id": 6,
+        "typeOf": "Proyecto",
+        "nombreProyecto": "Plataforma de Cursos Online",
+        "description": "Sistema para crear, vender y consumir cursos digitales con seguimiento de progreso.",
+        "categoria": "Educación",
+        "formato": "PDF",
+        "mostrable": true
+    },
+    {
+        "id": 7,
+        "typeOf": "Servicio",
+        "nombreProyecto": "Fotografía de Evento Deportivo",
+        "description": "Cobertura completa de eventos deportivos con entrega digital en alta calidad.",
+        "categoria": "Deporte",
+        "formato": "JPG",
+        "mostrable": true
+    },
+    {
+        "id": 8,
+        "typeOf": "Proyecto",
+        "nombreProyecto": "[ Modificado ]Jornada de Bienestar Corporativo",
+        "description": "Evento empresarial enfocado en salud mental, actividad física y trabajo en equipo.",
+        "categoria": "SaludModificado",
+        "formato": "PDF",
+        "mostrable": false
+    },
+    {
+        "id": 1776815291882,
+        "nombreProyecto": "{modificado }prueba eliminar logico",
+        "description": "logico logicoo ",
+        "categoria": "logico",
+        "mostrable": false
+    },
+    {
+        "id": 1776815660308,
+        "nombreProyecto": "Test para eliminar [MODIFICADO]",
+        "description": "Eliminar con eliminacion logica",
+        "categoria": "Elliminacion ",
+        "mostrable": false
+    }
+]

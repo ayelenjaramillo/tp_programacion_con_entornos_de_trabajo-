@@ -1,0 +1,12 @@
+<%- include("../partials/header.ejs") %>
+    <div class="container mt-5">
+      <h3 class="main"><%= titulo %></h3>
+    
+      <form action="/proyectos/editar/<%=proyecto.id%>?_method=PUT" method="POST" >
+        <input type="text" name="nombreProyecto" value="<%=proyecto.nombreProyecto%>" placeholder="Nombre del proyecto" class="form-control mt-2 mb-2" />
+        <input type="text" name="description" value="<%=proyecto.description%>" placeholder="Agrega una descripción del proyecto" class="form-control mt-2 mb-2" />
+        <input type="text" name="categoria" value="<%=proyecto.categoria%>" placeholder="Ingresá la categoria de tu proyecto" class="form-control mt-2 mb-2"  />
+        <button type="submit" class="mb-3 btn add">Enviá tu proyecto modificado</button>
+        </form>
+        </div>
+        <%-include("../partials/footer") %>

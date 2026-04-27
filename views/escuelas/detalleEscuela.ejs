@@ -1,0 +1,15 @@
+<%- include("../partials/header.ejs") %>
+    <div class="container text-center mt-5">
+      <h3 class="main"><%= titulo %></h3>
+      <p><%= escuela.nombreEscuela %></p>
+      <p> Numeración del padrón: <%= escuela.numeroEscuela %></p>
+      <p>Localidad: <%= escuela.localidad %></p>
+      <p> Región<%= escuela.region %></p>
+      <p>Directivo a cargo: <%= escuela.directora %></p>
+      <span>
+        <button class="btn btn-warning m-2 "> <a href="/escuelas/editar/<%=escuela.id%>" class="text-decoration-none">Edita la información de la escuela</a></button>
+        <form action="/escuelas/<%=escuela.id%>?_method=DELETE" method="POST"><button type="submit" class="btn btn-danger">Eliminá la escuela</button></form>
+        <button class="btn m-2"><a href="/escuelas" >Volver</a></button>
+      </span>
+    </div>
+    <%- include("../partials/footer") %>

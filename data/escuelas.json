@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "nombreEscuela": "Escuela Primaria N° 123",
+        "numeroEscuela": "123",
+        "localidad": "Edito la localidad: GAIMAN",
+        "region": "Valle",
+        "directora": "María González",
+        "mostrable": true
+    },
+    {
+        "id": 2,
+        "nombreEscuela": "Escuela Secundaria N° 45",
+        "numeroEscuela": 45,
+        "localidad": "Puerto Madryn",
+        "region": "Costa",
+        "directora": "Laura Fernández",
+        "mostrable": true
+    },
+    {
+        "id": 3,
+        "nombreEscuela": "Escuela Técnica N° 0789",
+        "numeroEscuela": "789",
+        "localidad": "Comodoro Rivadavia",
+        "region": "Sur",
+        "directora": "Ana Rodríguez",
+        "mostrable": true
+    },
+    {
+        "id": 4,
+        "nombreEscuela": "Escuela Rural N° 12",
+        "numeroEscuela": 12,
+        "localidad": "Gaiman",
+        "region": "Valle",
+        "directora": "Sofía Martínez",
+        "mostrable": true
+    },
+    {
+        "id": 5,
+        "nombreEscuela": "Escuela Primaria N° 67",
+        "numeroEscuela": 67,
+        "localidad": "Rawson",
+        "region": "Costa",
+        "directora": "Carolina López",
+        "mostrable": true
+    },
+    {
+        "id": 1777069861391,
+        "nombreEscuela": "EscuelaTest",
+        "numeroEscuela": "234",
+        "localidad": "Trelew",
+        "region": "Valle",
+        "directora": "Bati Jaramillo",
+        "mostrable": false
+    }
+]

@@ -1,0 +1,12 @@
+<%- include("../partials/header.ejs") %>
+
+<div class="container text-center mt-5 p-2">
+
+    <h3 class="main"> <%= titulo %></h3>
+    <p> <%= proyecto.description %></p>
+    <span>
+        <button class="btn btn-warning m-2"><a href="/proyectos/editar/<%=proyecto.id%>" class="text-decoration-none">Editar proyecto</a></button>
+        <form action="/proyectos/<%=proyecto.id%>?_method=DELETE" method="POST"><button type="submit" class="btn btn-danger"> Eliminar proyecto </button></form>
+        <button class="btn m-2"><a href="/proyectos"  class="text-decoration-none">Volver</a></button>
+    </span></div>
+    <%- include("../partials/footer") %>

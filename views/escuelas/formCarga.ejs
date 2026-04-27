@@ -1,0 +1,40 @@
+<%- include("../partials/header.ejs") %>
+<div class="container mt-5">
+  <h3 class="main"><%= titulo %></h3>
+
+  <form method="POST" action="/escuelas/nuevo">
+    <div class="mb-3">
+      <input
+        type="text"
+        name="nombreEscuela"
+        placeholder="Nombre de la escuela"
+        class="form-control" 
+      />
+    </div>
+    <div class="mb-3">
+      <input
+        type="number"
+        name="numeroEscuela"
+        placeholder="Numero de la escuela"
+        class="form-control mt-2 mb-2" 
+      />
+    </div>
+    <div class="mb-3">
+      <input type="text" name="localidad" placeholder="Localidad" class="form-control mt-2 mb-2"  />
+    </div>
+    <div class="mb-3">
+      <input
+        type="text"
+        name="region"
+        placeholder="Region a la que pertenece el colegio"
+        class="form-control mt-2 mb-2" 
+      />
+    </div>
+    <div class="mb-3">
+      <input type="text" name="directora" placeholder="Directivo a cargo" class="form-control mt-2 mb-2"  />
+    </div>
+    <button type="submit" class="mb-3 btn add">Agregá tu escuela</button>
+  </form>
+  <button><a href="/escuelas">Volver</a></button>
+</div>
+<%-include("../partials/footer")%>

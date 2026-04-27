@@ -1,0 +1,43 @@
+<%- include("../partials/header.ejs") %>
+<div class="container mt-5">
+<h3 class="main"><%= titulo %></h3>
+<form method="POST" action="/escuelas/editar/<%=escuela.id%>?_method=PUT">
+  <input
+    type="text"
+    name="nombreEscuela"
+    placeholder="Nombre de la escuela"
+    value="<%=escuela.nombreEscuela%>"
+    class="form-control mt-2 mb-2" 
+  />
+  <input
+    type="number"
+    name="numeroEscuela"
+    placeholder="Numero de la escuela"
+    value="<%=escuela.numeroEscuela%>"
+    class="form-control mt-2 mb-2" 
+  />
+  <input
+    type="text"
+    name="localidad"
+    placeholder="Localidad"
+    value="<%=escuela.localidad%>"
+    class="form-control mt-2 mb-2" 
+  />
+  <input
+    type="text"
+    name="region"
+    placeholder="Region a la que pertenece el colegio"
+    value="<%=escuela.region%>"
+    class="form-control mt-2 mb-2" 
+  />
+  <input
+    type="text"
+    name="directora"
+    placeholder="Directivo a cargo"
+    value="<%=escuela.directora%>"
+    class="form-control mt-2 mb-2" 
+  />
+  <button type="submit" class="mb-3 btn add">Editá los datos de tu escuela</button>
+</form>
+<button ><a href="/escuelas" class="text-decoration-none">Volver</a></button> </div>
+<%-include("../partials/footer") %>
