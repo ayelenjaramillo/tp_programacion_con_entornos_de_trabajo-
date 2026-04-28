@@ -4,7 +4,7 @@
         "typeOf": "Proyecto",
         "nombreProyecto": "Clínica de Fútbol Infantil",
         "description": "Programa de entrenamiento para niños de 6 a 12 años enfocado en habilidades técnicas y trabajo en equipo.",
-        "categoria": "Deporte",
+        "categoria": "Deporte/Artistica",
         "formato": "PDF",
         "mostrable": true
     },
@@ -85,5 +85,12 @@
         "description": "Eliminar con eliminacion logica",
         "categoria": "Elliminacion ",
         "mostrable": false
+    },
+    {
+        "id": 1777327649079,
+        "nombreProyecto": "TEST",
+        "description": "TESTDescripcion",
+        "categoria": "Test Categoria",
+        "mostrable": true
     }
 ]
