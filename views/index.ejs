@@ -1,36 +1,224 @@
 <%- include("./partials/header.ejs") %>
-<div class="container text-center mt-5 mb-5">
-  <h1 class="p_title mb-5"><%= titulo %></h1>
-  <p class="mb-5">
-    Aplicación CRUD enfocada en la gestión de proyectos educativos y las
-    escuelas que participan en ellos. Permite organizar, visualizar y
-    administrar información de forma dinámica, facilitando el seguimiento de
-    cada iniciativa
-  </p>
-  <div class="row justify-content-center">
-    <div class="col-md-4">
-      <div
-        class="card p-3 d-flex justify-content-center align-items-center text-center card-custom"
-      >
-        <h3>
-          <a href="/escuelas" class="text-decoration-none title"
-            >Escuelas que participan</a
-          >
-        </h3>
-      </div>
-    </div>
 
-    <div class="col-md-4">
-      <div
-        class="card p-3 d-flex justify-content-center align-items-center text-center card-custom"
-      >
-        <h3 class="text-center">
-          <a href="/proyectos" class="text-decoration-none title d-block"
-            >Proyectos que participan</a
-          >
-        </h3>
-      </div>
-    </div>
-  </div>
+<div class="min-h-screen bg-slate-50">
+
+    <section class="max-w-7xl mx-auto px-8 py-20">
+
+      <div class="grid lg:grid-cols-[1.15fr_1fr] gap-16 items-start">
+
+            <div class="max-w-xl pt-6 lg:pt-12">
+
+              <span class="inline-block bg-[#5894A7] text-white px-5 py-2 rounded-full text-sm mb-8">
+                Programa Provincial
+            </span>
+            
+            <h1 class="text-5xl  font-extrabold text-[#21708C] leading-tight tracking-tight">
+                Gestión de Proyectos
+                <br>
+                Escolares
+            </h1>
+
+                <p class="mt-8 text-xl text-gray-600 leading-9">
+
+                    Registrá escuelas, administrá proyectos y organizá toda la información de la Feria
+                    Provincial de Ciencias desde un único lugar.
+
+                </p>
+
+                <div class="flex items-center gap-3 mt-10">
+
+                    <a href="/proyectos"
+                        class="bg-[#21708C] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#5894A7] transition">
+
+                        Ver proyectos
+
+                    </a>
+
+                    <a href="/escuelas"
+                        class="border-2 border-[#21708C] text-[#21708C] px-8 py-4 rounded-xl font-semibold hover:bg-[#21708C] hover:text-white transition">
+
+                        Escuelas
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div>
+
+                <div class="bg-[#21708C] rounded-[35px] p-5 shadow-2xl">
+
+                    <img src="/img/home.jpg"
+                        class="rounded-3xl w-full h-[420px] object-cover">
+
+                    <div class="flex items-center gap-5 mt-6">
+
+                        <div
+                            class="bg-[#FFC815] rounded-full w-16 h-16 flex items-center justify-center text-3xl">
+
+                            📚
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="text-white text-xl font-bold">
+
+                                Participá de la Feria
+
+                            </h3>
+
+                            <p class="text-white/80">
+
+                                Sumá tu institución y presentá nuevos proyectos.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="max-w-7xl mx-auto pb-20 px-8">
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <div
+                class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition">
+
+                <div
+                    class="w-16 h-16 rounded-full bg-[#21708C] text-white flex justify-center items-center text-3xl">
+
+                    🏫
+
+                </div>
+
+                <h2 class="text-2xl font-bold mt-6">
+
+                    Escuelas
+
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+
+                    Administración de escuelas participantes y sus responsables.
+
+                </p>
+
+                <a href="/escuelas"
+                    class="inline-block mt-6 text-[#21708C] font-semibold">
+
+                    Ver más →
+
+                </a>
+
+            </div>
+
+
+
+            <div
+                class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition">
+
+                <div
+                    class="w-16 h-16 rounded-full bg-[#5894A7] text-white flex justify-center items-center text-3xl">
+
+                    📋
+
+                </div>
+
+                <h2 class="text-2xl font-bold mt-6">
+
+                    Proyectos
+
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+
+                    Gestioná cada proyecto, docentes responsables y participantes.
+
+                </p>
+
+                <a href="/proyectos"
+                    class="inline-block mt-6 text-[#21708C] font-semibold">
+
+                    Ver más →
+
+                </a>
+
+            </div>
+
+
+
+            <div
+                class="bg-white rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition">
+
+                <div
+                    class="w-16 h-16 rounded-full bg-[#FFC815] flex justify-center items-center text-3xl">
+
+                    🏆
+
+                </div>
+
+                <h2 class="text-2xl font-bold mt-6">
+
+                    Feria Provincial
+
+                </h2>
+
+                <p class="text-gray-500 mt-4">
+
+                    Organizá la participación y seguimiento de todas las instituciones.
+
+                </p>
+
+                <a href="/proyectos/nuevo"
+                    class="inline-block mt-6 text-[#21708C] font-semibold">
+
+                    Inscribirse →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="bg-[#21708C] py-20">
+
+        <div class="max-w-5xl mx-auto text-center px-8">
+
+            <h2 class="text-5xl font-bold text-white">
+
+                Tu escuela puede participar
+
+            </h2>
+
+            <p class="text-white/80 text-xl mt-6">
+
+                Registrá nuevos proyectos y participá de la próxima edición de la Feria Provincial de Ciencias.
+
+            </p>
+
+            <a href="/proyectos/nuevo"
+                class="inline-block mt-10 bg-[#FFC815] px-10 py-4 rounded-xl text-lg font-bold hover:scale-105 transition">
+
+                Comenzar ahora
+
+            </a>
+
+        </div>
+
+    </section>
+
 </div>
+
 <%- include("./partials/footer.ejs") %>

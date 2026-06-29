@@ -1,43 +1,114 @@
 <%- include("../partials/header.ejs") %>
-<div class="container mt-5">
-<h3 class="main"><%= titulo %></h3>
-<form method="POST" action="/escuelas/editar/<%=escuela.id%>?_method=PUT">
-  <input
-    type="text"
-    name="nombreEscuela"
-    placeholder="Nombre de la escuela"
-    value="<%=escuela.nombreEscuela%>"
-    class="form-control mt-2 mb-2" 
-  />
-  <input
-    type="number"
-    name="numeroEscuela"
-    placeholder="Numero de la escuela"
-    value="<%=escuela.numeroEscuela%>"
-    class="form-control mt-2 mb-2" 
-  />
-  <input
-    type="text"
-    name="localidad"
-    placeholder="Localidad"
-    value="<%=escuela.localidad%>"
-    class="form-control mt-2 mb-2" 
-  />
-  <input
-    type="text"
-    name="region"
-    placeholder="Region a la que pertenece el colegio"
-    value="<%=escuela.region%>"
-    class="form-control mt-2 mb-2" 
-  />
-  <input
-    type="text"
-    name="directora"
-    placeholder="Directivo a cargo"
-    value="<%=escuela.directora%>"
-    class="form-control mt-2 mb-2" 
-  />
-  <button type="submit" class="mb-3 btn add">Editá los datos de tu escuela</button>
-</form>
-<button ><a href="/escuelas" class="text-decoration-none">Volver</a></button> </div>
-<%-include("../partials/footer") %>
+
+<div class="min-h-screen bg-slate-50">
+
+  <div class="max-w-3xl mx-auto px-8 py-16">
+
+    <a href="/escuelas"
+      class="inline-flex items-center text-[#21708C] font-semibold hover:text-[#5894A7] transition mb-6">
+      ← Volver a escuelas
+    </a>
+
+    <div class="mb-10">
+      <h1 class="text-4xl font-extrabold text-[#21708C]">
+        <%= titulo %>
+      </h1>
+
+      <div class="mt-3 w-20 h-1 rounded-full bg-[#FFC815]"></div>
+    </div>
+
+    <div class="bg-white rounded-3xl shadow-lg p-8">
+
+      <form method="POST"
+            action="/escuelas/editar/<%= escuela.id %>?_method=PUT"
+            class="space-y-5">
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Nombre de la escuela
+          </label>
+
+          <input
+            type="text"
+            name="nombreEscuela"
+            value="<%= escuela.nombreEscuela %>"
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          />
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Número de la escuela
+          </label>
+
+          <input
+            type="number"
+            name="numeroEscuela"
+            value="<%= escuela.numeroEscuela %>"
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          />
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Localidad
+          </label>
+
+          <input
+            type="text"
+            name="localidad"
+            value="<%= escuela.localidad %>"
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          />
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Región
+          </label>
+
+          <input
+            type="text"
+            name="region"
+            value="<%= escuela.region %>"
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          />
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Directivo a cargo
+          </label>
+
+          <input
+            type="text"
+            name="directora"
+            value="<%= escuela.directora %>"
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          />
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+
+          <button
+            type="submit"
+            class="bg-[#21708C] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#5894A7] transition shadow-md w-full sm:w-auto">
+            Editar escuela
+          </button>
+
+          <a href="/escuelas"
+            class="border border-[#21708C] text-[#21708C] px-6 py-3 rounded-xl font-semibold hover:bg-[#21708C] hover:text-white transition text-center w-full sm:w-auto">
+            Cancelar
+          </a>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
+
+<%- include("../partials/footer.ejs") %>

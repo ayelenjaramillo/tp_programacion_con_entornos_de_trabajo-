@@ -21,7 +21,7 @@ Aplicación CRUD enfocada en la gestión de proyectos educativos y las escuelas 
 - Express
 - Archivos JSON (persistencia de datos)
 - EJS (motor de vistas)
-- Bootstrap (estilos)
+- Tailwind CSS (estilos)
 ## Installation
 
 

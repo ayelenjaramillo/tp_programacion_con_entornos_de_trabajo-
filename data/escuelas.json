@@ -52,5 +52,14 @@
         "region": "Valle",
         "directora": "Bati Jaramillo",
         "mostrable": false
+    },
+    {
+        "id": 1777932900617,
+        "nombreEscuela": "Test",
+        "numeroEscuela": "1234",
+        "localidad": "Trelew",
+        "region": "Iv",
+        "directora": "Pepita Gonzalez",
+        "mostrable": false
     }
 ]

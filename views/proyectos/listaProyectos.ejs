@@ -1,24 +1,76 @@
 <%- include("../partials/header.ejs") %>
-<div class="container m-5">
-   <a class="text-decoration-none back" href="http://localhost:3000/">Volver al home</a>
-  <h3 class="main"><%= titulo %></h3>
-  <div class="row">
-    <% proyectos.forEach(p => { %>
-      <div class="col-12 col-md-6 col-lg-3 mt-4">
-    <div class="card p-4 ">
-      <h5>
-        <a href="/proyectos/detalle/<%=p.id%>" class="text-decoration-none title"><%= p.nombreProyecto %></a>
-      </h5>
-      <p><%= p.description %></p>
-      <p><%= p.categoria %></p>
-  </div></div>
-  <%}); %>
-</div>
-<button class="btn mt-5 add">
-  <a href="/proyectos/nuevo" class="text-decoration-none add"
-    >Agregar un proyecto</a
-  >
-</button>
+
+<div class="min-h-screen bg-slate-50">
+
+    <div class="max-w-7xl mx-auto px-8 py-16">
+
+        <a href="/"
+            class="inline-flex items-center text-[#21708C] font-semibold hover:text-[#5894A7] transition mb-6">
+            ← Volver al inicio
+        </a>
+
+        <div class="mb-12">
+            <h1 class="text-5xl font-extrabold text-[#21708C]">
+                <%= titulo %>
+            </h1>
+
+            <div class="mt-3 w-24 h-1 rounded-full bg-[#FFC815]"></div>
+        </div>
+
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+
+            <% proyectos.forEach(p => { %>
+
+                <div class="bg-white rounded-3xl shadow-lg p-7 hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <h2 class="text-2xl font-bold text-[#21708C] mb-4">
+
+                        <a href="/proyectos/detalle/<%=p.id%>"
+                            class="hover:text-[#5894A7] transition">
+
+                            <%= p.nombreProyecto %>
+
+                        </a>
+
+                    </h2>
+
+                    <div class="space-y-3 text-gray-600">
+
+                        <p>
+                            <span class="font-semibold text-gray-800">
+                                Descripción:
+                            </span><br>
+
+                            <%= p.description %>
+                        </p>
+
+                        <div class="pt-2">
+                          <span class="inline-block bg-[#FFC815] text-gray-900 text-sm font-semibold px-4 py-1 rounded-full">
+                              <%= p.categoria %>
+                          </span>
+                      </div>
+
+                    </div>
+
+                </div>
+
+            <% }); %>
+
+        </div>
+
+        <div class="mt-14">
+
+            <a href="/proyectos/nuevo"
+                class="inline-block bg-[#21708C] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#5894A7] transition shadow-md">
+
+                Agregar un proyecto
+
+            </a>
+
+        </div>
+
+    </div>
 
 </div>
+
 <%- include("../partials/footer") %>

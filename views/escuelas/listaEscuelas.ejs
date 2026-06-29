@@ -1,26 +1,87 @@
 <%- include("../partials/header.ejs") %>
-<div class="container mt-5">
-  <a class="text-decoration-none back" href="http://localhost:3000/">Volver al home</a>
-  <h3 class="main"><%= titulo %></h3>
-  <div class="row">
-    <% escuelas.forEach(e=>{ %>
-    <div class="col-12 col-md-6 col-lg-3 mt-4">
-      <div class="card p-4">
-      <h5>
-        <a href="/escuelas/detalle/<%=e.id%>" class="text-decoration-none title"
-          ><%= e.nombreEscuela %>
+
+<div class="min-h-screen bg-slate-50">
+
+    <div class="max-w-7xl mx-auto px-8 py-16">
+
+        <a href="http://localhost:3000/"
+            class="inline-flex items-center text-[#21708C] font-semibold hover:text-[#5894A7] transition mb-6">
+
+            ← Volver al inicio
+
         </a>
-      </h5>
-      <p>Región: <%= e.region %></p>
-      <p>Localidad: <%= e.localidad %></p>
+
+        <div class="mb-12">
+
+            <h1 class="text-5xl font-extrabold text-[#21708C]">
+                <%= titulo %>
+            </h1>
+
+            <div class="mt-3 w-24 h-1 rounded-full bg-[#FFC815]"></div>
+
+        </div>
+
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+
+            <% escuelas.forEach(e=>{ %>
+
+                <div
+                    class="bg-white rounded-3xl shadow-lg p-7 hover:-translate-y-2 hover:shadow-xl transition duration-300">
+
+                    <h2 class="text-2xl font-bold text-[#21708C] mb-5">
+
+                        <a href="/escuelas/detalle/<%=e.id%>"
+                            class="hover:text-[#5894A7] transition">
+
+                            <%= e.nombreEscuela %>
+
+                        </a>
+
+                    </h2>
+
+                    <div class="space-y-3 text-gray-600">
+
+                        <p>
+
+                            <span class="font-semibold text-gray-800">
+                                Región:
+                            </span>
+
+                            <%= e.region %>
+
+                        </p>
+
+                        <p>
+
+                            <span class="font-semibold text-gray-800">
+                                Localidad:
+                            </span>
+
+                            <%= e.localidad %>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            <% }) %>
+
+        </div>
+
+        <div class="mt-14">
+
+            <a href="/escuelas/nuevo"
+                class="inline-block bg-[#21708C] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#5894A7] transition shadow-md">
+
+                Agregar una escuela
+
+            </a>
+
+        </div>
+
     </div>
-    </div>
-    <% }) %>
-  </div>
-  <button class="btn mt-5 add">
-    <a href="/escuelas/nuevo" class="text-decoration-none add"
-      >Agregar una escuela</a
-    >
-  </button>
+
 </div>
+
 <%-include("../partials/footer") %>
