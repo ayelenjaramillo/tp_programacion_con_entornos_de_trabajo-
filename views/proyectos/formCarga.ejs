@@ -1,44 +1,88 @@
 <%- include("../partials/header.ejs") %>
 
-<div class="container mt-5">
+<div class="min-h-screen bg-slate-50">
 
-  <a class="text-decoration-none back" href="/">
-    Volver al home
-  </a>
+  <div class="max-w-3xl mx-auto px-8 py-16">
 
-  <h3 class="main"><%= titulo %></h3>
+    <a href="/proyectos"
+      class="inline-flex items-center text-[#21708C] font-semibold hover:text-[#5894A7] transition mb-6">
+      ← Volver a proyectos
+    </a>
 
-  <form method="POST" action="/proyectos/nuevo">
+    <div class="mb-10">
+      <h1 class="text-4xl font-extrabold text-[#21708C]">
+        <%= titulo %>
+      </h1>
 
-    <input
-      type="text"
-      name="nombreProyecto"
-      placeholder="Nombre del proyecto"
-      class="form-control mt-2 mb-2"
-      required
-    />
+      <div class="mt-3 w-20 h-1 rounded-full bg-[#FFC815]"></div>
+    </div>
 
-    <input
-      type="text"
-      name="description"
-      placeholder="Agrega una descripción del proyecto"
-      class="form-control mt-2 mb-2"
-      required
-    />
+    <div class="bg-white rounded-3xl shadow-lg p-8">
 
-    <input
-      type="text"
-      name="categoria"
-      placeholder="Ingresá la categoría de tu proyecto"
-      class="form-control mt-2 mb-2"
-      required
-    />
+      <form method="POST" action="/proyectos/nuevo" class="space-y-5">
 
-    <button type="submit" class="mt-3 btn add">
-      Envía tu proyecto
-    </button>
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Nombre del proyecto
+          </label>
 
-  </form>
+          <input
+            type="text"
+            name="nombreProyecto"
+            placeholder="Nombre del proyecto"
+            required
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          />
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Descripción
+          </label>
+
+          <textarea
+            name="description"
+            rows="4"
+            placeholder="Agregá una descripción del proyecto"
+            required
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          ></textarea>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            Categoría
+          </label>
+
+          <input
+            type="text"
+            name="categoria"
+            placeholder="Ingresá la categoría del proyecto"
+            required
+            class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-[#21708C]"
+          />
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+
+          <button
+            type="submit"
+            class="bg-[#21708C] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#5894A7] transition shadow-md w-full sm:w-auto">
+            Agregar proyecto
+          </button>
+
+          <a href="/proyectos"
+            class="border border-[#21708C] text-[#21708C] px-6 py-3 rounded-xl font-semibold hover:bg-[#21708C] hover:text-white transition text-center w-full sm:w-auto">
+            Cancelar
+          </a>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
 
 </div>
 
